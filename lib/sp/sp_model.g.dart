@@ -25,8 +25,5 @@ SpSendKeyValueModel _$SpSendKeyValueModelFromJson(Map<String, dynamic> json) =>
     );
 
 Map<String, dynamic> _$SpSendKeyValueModelToJson(
-        SpSendKeyValueModel instance) =>
-    <String, dynamic>{
-      'value': instance.value,
-      'runtimeType': instance.$type,
-    };
+  SpSendKeyValueModel instance,
+) => <String, dynamic>{'value': instance.value, 'runtimeType': instance.$type};

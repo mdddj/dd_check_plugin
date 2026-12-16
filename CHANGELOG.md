@@ -1,3 +1,34 @@
+# 6.0.0
+
+* 移除 Android/iOS/macOS/Windows 原生平台实现，改为纯 Dart/Flutter 包
+* `hive` 替换为 `hive_ce`
+* 新增 SP 编辑功能：支持修改 String/Bool/Int/Double 值、删除单个 key、清空所有 key，操作后自动刷新面板
+* 新增 socket 消息 `SET_NEW_STRING_VALUE`、`SET_NEW_BOOL_VALUE`、`SET_NEW_INT_VALUE`、`SET_NEW_DOUBLE_VALUE`、`SP_REMOVE_A_KEY`、`SP_REMOVE_ALL_KEY`
+* `SpViewUtil` 重构为单例
+* 最低 SDK 要求提升到 3.8.0
+* 依赖升级：`freezed` 4.x、`json_serializable` 6.x、`build_runner` 2.17.x、`get_it` 9.x、`flutter_lints` 6.x、`dio` 5.11.x、`logger` 2.8.x
+
+# 5.1.1
+
+* 依赖升级
+
+# 5.0.1
+
+hive替换成 hive_ce
+
+# 4.1.0
+
+* 依赖升级
+
+# 4.0.2
+
+* 新增编辑sp的操作
+* 这个注意: 需要 flutterX版本大于 5.7.0
+
+# 4.0.1
+
+* 新增编辑sp的值功能
+
 # 4.0.0
 * 功能重构
 * 删除 `DataFormatVersions`

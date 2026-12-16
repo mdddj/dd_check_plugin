@@ -19,7 +19,8 @@ _SendResponseModel _$SendResponseModelFromJson(Map<String, dynamic> json) =>
           json['responseHeaders'] as Map<String, dynamic>? ?? const {},
       timestamp: (json['timestamp'] as num?)?.toInt() ?? 0,
       projectName: json['projectName'] as String? ?? '',
-      extendNotes: (json['extendNotes'] as List<dynamic>?)
+      extendNotes:
+          (json['extendNotes'] as List<dynamic>?)
               ?.map((e) => e as String)
               .toList() ??
           const [],

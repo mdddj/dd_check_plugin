@@ -7,16 +7,12 @@ part of 'socket_send_model.dart';
 // **************************************************************************
 
 SocketSendModelEmpty _$SocketSendModelEmptyFromJson(
-        Map<String, dynamic> json) =>
-    SocketSendModelEmpty(
-      $type: json['runtimeType'] as String?,
-    );
+  Map<String, dynamic> json,
+) => SocketSendModelEmpty($type: json['runtimeType'] as String?);
 
 Map<String, dynamic> _$SocketSendModelEmptyToJson(
-        SocketSendModelEmpty instance) =>
-    <String, dynamic>{
-      'runtimeType': instance.$type,
-    };
+  SocketSendModelEmpty instance,
+) => <String, dynamic>{'runtimeType': instance.$type};
 
 SpViewSendModel _$SpViewSendModelFromJson(Map<String, dynamic> json) =>
     SpViewSendModel(
@@ -39,7 +35,4 @@ PingViewSendModel _$PingViewSendModelFromJson(Map<String, dynamic> json) =>
     );
 
 Map<String, dynamic> _$PingViewSendModelToJson(PingViewSendModel instance) =>
-    <String, dynamic>{
-      'type': instance.type,
-      'runtimeType': instance.$type,
-    };
+    <String, dynamic>{'type': instance.type, 'runtimeType': instance.$type};

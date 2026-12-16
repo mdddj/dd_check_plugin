@@ -7,27 +7,27 @@ part of 'public_send_model.dart';
 // **************************************************************************
 
 PublicSendModelDefault _$PublicSendModelDefaultFromJson(
-        Map<String, dynamic> json) =>
-    PublicSendModelDefault(
-      type: json['type'] as String? ?? '',
-      data: json['data'] as String? ?? '',
-      $type: json['runtimeType'] as String?,
-    );
+  Map<String, dynamic> json,
+) => PublicSendModelDefault(
+  type: json['type'] as String? ?? '',
+  data: json['data'] as String? ?? '',
+  $type: json['runtimeType'] as String?,
+);
 
 Map<String, dynamic> _$PublicSendModelDefaultToJson(
-        PublicSendModelDefault instance) =>
-    <String, dynamic>{
-      'type': instance.type,
-      'data': instance.data,
-      'runtimeType': instance.$type,
-    };
+  PublicSendModelDefault instance,
+) => <String, dynamic>{
+  'type': instance.type,
+  'data': instance.data,
+  'runtimeType': instance.$type,
+};
 
 PublicSendModelArr _$PublicSendModelArrFromJson(Map<String, dynamic> json) =>
     PublicSendModelArr(
       type: json['type'] as String? ?? '',
       data:
           (json['data'] as List<dynamic>?)?.map((e) => e as String).toList() ??
-              const [],
+          const [],
       $type: json['runtimeType'] as String?,
     );
 

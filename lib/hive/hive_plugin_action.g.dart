@@ -7,10 +7,10 @@ part of 'hive_plugin_action.dart';
 // **************************************************************************
 
 HiveGetKeys _$HiveGetKeysFromJson(Map<String, dynamic> json) => HiveGetKeys(
-      json['projectName'] as String,
-      json['boxName'] as String,
-      $type: json['action'] as String?,
-    );
+  json['projectName'] as String,
+  json['boxName'] as String,
+  $type: json['action'] as String?,
+);
 
 Map<String, dynamic> _$HiveGetKeysToJson(HiveGetKeys instance) =>
     <String, dynamic>{
@@ -20,9 +20,9 @@ Map<String, dynamic> _$HiveGetKeysToJson(HiveGetKeys instance) =>
     };
 
 HiveGetBoxs _$HiveGetBoxsFromJson(Map<String, dynamic> json) => HiveGetBoxs(
-      json['projectName'] as String,
-      $type: json['action'] as String?,
-    );
+  json['projectName'] as String,
+  $type: json['action'] as String?,
+);
 
 Map<String, dynamic> _$HiveGetBoxsToJson(HiveGetBoxs instance) =>
     <String, dynamic>{
@@ -31,11 +31,11 @@ Map<String, dynamic> _$HiveGetBoxsToJson(HiveGetBoxs instance) =>
     };
 
 HiveGetValue _$HiveGetValueFromJson(Map<String, dynamic> json) => HiveGetValue(
-      json['projectName'] as String,
-      json['key'] as String,
-      json['boxName'] as String,
-      $type: json['action'] as String?,
-    );
+  json['projectName'] as String,
+  json['key'] as String,
+  json['boxName'] as String,
+  $type: json['action'] as String?,
+);
 
 Map<String, dynamic> _$HiveGetValueToJson(HiveGetValue instance) =>
     <String, dynamic>{
