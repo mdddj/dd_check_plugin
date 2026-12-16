@@ -92,7 +92,7 @@ mixin HiveTools {
     try {
       final find =
           getBoxNames.firstWhere((element) => element.boxName == boxName);
-      return find.getBox;
+      return await find.getBox;
     } catch (_) {}
     return null;
   }

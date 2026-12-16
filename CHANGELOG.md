@@ -1,3 +1,7 @@
+# 6.0.1
+
+* 修复 `HiveTools.getBox` 在 `try` 中返回未 `await` 的 Future 警告
+
 # 6.0.0
 
 * 移除 Android/iOS/macOS/Windows 原生平台实现，改为纯 Dart/Flutter 包
